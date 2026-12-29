@@ -45,11 +45,17 @@ The objective is to perform Exploratory Data Analysis (EDA) on retail sales data
 - Develop targeted promotions for the Beauty category.
 
 ## Project Structure
-```text
+
 DataAnalytics-L1-EDARetailSales/
+│
 ├── README.md
 ├── Retail_Sales_Analysis.ipynb
-└── retail_sales_dataset.xls
+├── retail_sales_dataset.xls
+├── monthly_sales_trend.png
+├── quarterly_sales.png
+├── gender_sales.png
+├── age_group_sales.png
+└── correlation_heatmap.png
 ```
 
 ## Author
