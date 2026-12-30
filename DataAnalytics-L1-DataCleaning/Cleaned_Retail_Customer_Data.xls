@@ -1,0 +1,15 @@
+Customer_ID,Name,Gender,Age,Purchase_Amount,Purchase_Date
+C101,Aamir,Male,25,2500.0,2026-01-05
+C102,Sara,Female,30,1800.0,2026-01-05
+C103,Rahul,Male,28,3200.0,2026-01-07
+C104,Bilal,Male,29,4500.0,2026-01-08
+C105,Zoya,Female,35,2450.0,2026-01-09
+C106,John,Male,29,2100.0,2026-01-10
+C107,Ayesha,Female,24,4825.0,2026-01-11
+C108,Rohan,Male,29,1500.0,2026-01-12
+C109,Mehak,Female,32,2800.0,2026-01-13
+C110,David,Male,27,1900.0,2026-01-14
+C112,Fatima,Female,31,2400.0,2026-01-15
+C113,Arjun,Male,29,1700.0,2026-01-16
+C114,Noor,Female,26,2450.0,2026-01-17
+C115,Sameer,Male,29,4825.0,2026-01-18
