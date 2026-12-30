@@ -57,3 +57,36 @@ This is a synthetic dataset created for demonstrating data cleaning techniques. 
 - Task: Task 3 – Cleaning Data
 
 **Created by: Peer Bilal Shah**
+## 📸 Project Screenshots
+
+The following screenshots demonstrate the complete data cleaning workflow, from identifying data quality issues to producing the final cleaned dataset.
+
+### 1. Initial Dataset and Data Quality
+![Initial Messy Dataset](screenshots/01_Initial_Messy_Dataset.png)
+
+![Initial Data Quality Report](screenshots/02_Initial_Data_Quality_Report.png)
+
+![Problem Identification Report](screenshots/03_Problem_Identification_Report.png)
+
+### 2. Data Cleaning Process
+![Duplicate Removal](screenshots/04_Duplicate_Removal.png)
+
+![Missing Values Handling](screenshots/05_Missing_Values_Handling.png)
+
+![Gender Standardisation](screenshots/06_Gender_Standardisation.png)
+
+![Invalid Age Correction](screenshots/07_Invalid_Age_Correction.png)
+
+### 3. Outlier Detection and Date Standardisation
+![Outlier Detection](screenshots/08A_Outlier_Detection.png)
+
+![Outlier Treatment](screenshots/08B_Outlier_Treatment.png)
+
+![Date Standardisation](screenshots/09_Date_Standardisation.png)
+
+### 4. Final Results
+![Data Type Correction](screenshots/10_Data_Type_Correction.png)
+
+![Before and After Quality Report](screenshots/11_Before_After_Quality_Report.png)
+
+![Final Cleaned Dataset](screenshots/12_Final_Cleaned_Dataset.png)
