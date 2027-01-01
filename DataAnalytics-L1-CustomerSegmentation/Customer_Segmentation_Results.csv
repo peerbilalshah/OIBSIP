@@ -1,0 +1,21 @@
+CustomerID,Recency,Frequency,Monetary,Cluster,Customer_Segment
+1,5,20,5000,2,High-Value Customers
+2,10,18,4500,2,High-Value Customers
+3,15,17,4200,2,High-Value Customers
+4,20,15,4000,2,High-Value Customers
+5,25,14,3500,2,High-Value Customers
+6,30,12,3200,0,Regular Customers
+7,35,11,3000,0,Regular Customers
+8,40,10,2800,0,Regular Customers
+9,45,9,2500,0,Regular Customers
+10,50,8,2200,0,Regular Customers
+11,55,7,2000,0,Regular Customers
+12,60,6,1800,0,Regular Customers
+13,65,5,1500,1,Low-Engagement Customers
+14,70,4,1200,1,Low-Engagement Customers
+15,75,3,1000,1,Low-Engagement Customers
+16,80,3,900,1,Low-Engagement Customers
+17,85,2,700,1,Low-Engagement Customers
+18,90,2,600,1,Low-Engagement Customers
+19,95,1,400,1,Low-Engagement Customers
+20,100,1,300,1,Low-Engagement Customers
